@@ -3,17 +3,17 @@
 int main()
 // 41260103167
 {
-    int num1, num2;
+    float num1, num2;
 
     printf("Insert First Number: ");
-    scanf("%d", &num1);
+    scanf("%f", &num1);
 
     printf("Insert Second Number: ");
-    scanf("%d", &num2);
+    scanf("%f", &num2);
 
-    int result = num1 / num2;
+    float result = num1 / num2;
 
-    printf("The division result is: %d", result);
+    printf("The division result is: %f", result);
 
     return 0;
 }
