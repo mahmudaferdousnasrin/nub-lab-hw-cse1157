@@ -13,7 +13,7 @@ int main()
 
     int result = num1 * num2;
 
-    printf("The division result is: %d", result);
+    printf("The multiply result is: %d", result);
 
     return 0;
 }
